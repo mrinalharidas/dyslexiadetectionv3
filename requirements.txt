@@ -1,0 +1,12 @@
+flask
+opencv-python
+mediapipe
+tensorflow
+scikit-learn
+pandas
+numpy
+joblib
+groq
+google-generativeai
+openai
+python-dotenv

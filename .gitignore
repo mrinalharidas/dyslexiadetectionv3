@@ -1,0 +1,6 @@
+
+eye/
+__pycache__/
+*.pyc
+.env
+
